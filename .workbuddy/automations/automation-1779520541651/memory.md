@@ -4506,5 +4506,5 @@
 - **Git 状态**：核心代码零变更；git diff --stat 仅 3 个嵌套仓库指针占位（嵌套仓库脏状态与 211th~236th 一致）
 - **主仓库（操作前）**：421 commits，HEAD=950f0ee，与远端一致；git-tracked 46 文件
 - **操作**：新建 2026-12-04.md → MEMORY.md 压缩重写并置顶 237th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
-- **权威终态**：备份记录 @422 + 终态回填 @423；hash/commits/push 状态待回填（以 ls-remote 实测为准）
-- **结论**：待回填
+- **权威终态**：备份记录 456723c（@422，一次推送成功）+ 终态回填 @423；423 本地 / 423 远端（以 ls-remote 实测为准）；remote URL 已恢复无 Token
+- **结论**：✅ 237th 半日备份完成，无核心代码变更，GitHub 完全同步
