@@ -4497,3 +4497,14 @@
 - **操作**：新建 2026-12-03.md → MEMORY.md 置顶 236th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
 - **权威终态**：备份记录 @420 + 终态回填 @421；421 本地 / 421 远端；remote URL 已恢复无 Token
 - **结论**：✅ 236th 半日备份完成，无核心代码变更，GitHub 完全同步
+
+---
+
+## 2026-12-04 10:37 — 第二百三十七次备份
+- **触发**：12h 周期自动化；距 236th（2026-12-03 07:52，终态 @421）约 26.75 小时，错过 2 个窗口后补跑；本次为第 237 次半日备份
+- **开工核对**：ls-remote 一次成功，实测远端 HEAD=950f0ee = 本地 HEAD（236th 终态 @421，无遗留占位），无 443 阻断
+- **Git 状态**：核心代码零变更；git diff --stat 仅 3 个嵌套仓库指针占位（嵌套仓库脏状态与 211th~236th 一致）
+- **主仓库（操作前）**：421 commits，HEAD=950f0ee，与远端一致；git-tracked 46 文件
+- **操作**：新建 2026-12-04.md → MEMORY.md 压缩重写并置顶 237th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
+- **权威终态**：备份记录 @422 + 终态回填 @423；hash/commits/push 状态待回填（以 ls-remote 实测为准）
+- **结论**：待回填
