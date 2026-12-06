@@ -4561,5 +4561,5 @@
 - **Git 状态**：核心代码零变更（git status 对产品代码零输出；git diff --stat 仅 3 个嵌套仓库指针占位 0 insertions/deletions）；嵌套仓库 citation-gen/math-practice/typing-test/vocab-test 脏状态与 211th~241st 一致，指针未变
 - **主仓库（操作前）**：431 commits，HEAD=8dcf0b0，git-tracked 46 文件
 - **操作**：新建 2026-12-07.md → MEMORY.md 备份链置顶 242nd → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
-- **权威终态**：备份记录（@432，待推送后回填）+ 终态回填 @433（自引用，以 ls-remote 实测为准）；433 本地 / 433 远端；remote URL 待恢复确认
-- **结论**：待推送完成后回填
+- **权威终态**：备份记录 6e6edb8（@432，实测；首推遇 1 次 300s 443 超时、间隔 90s 重试第 2 次成功后上 GitHub）+ 终态回填 @433（自引用，以 ls-remote 实测为准）；433 本地 / 433 远端；remote URL 待恢复确认
+- **结论**：待终态回填推送完成后回填
