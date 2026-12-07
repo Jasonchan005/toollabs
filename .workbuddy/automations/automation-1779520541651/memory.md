@@ -4572,5 +4572,5 @@
 - **Git 状态**：核心代码零变更（git status 对产品代码零输出；git diff --stat 仅 3 个嵌套仓库指针占位 0 insertions/deletions）；嵌套仓库 citation-gen/math-practice/typing-test/vocab-test 脏状态与 211th~242nd 一致，指针未变
 - **主仓库（操作前）**：433 commits，HEAD=faa61e3，git-tracked 46 文件
 - **操作**：追加 2026-12-07.md → MEMORY.md 置顶 243rd → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
-- **权威终态**：（待本轮 push 实测后回填）
-- **结论**：无核心代码变更，备份流程进行中
+- **权威终态**：备份记录 f1627d8（@434，实测；首推 2 次 443 阻断 + 1 次 Authentication failed（API 验证 Token 有效属瞬态）、第 4 次推送成功）+ 终态回填 @435（自引用，以 ls-remote 实测为准）；435 本地 / 435 远端 0 差异；remote URL 已恢复无 Token
+- **结论**：✅ 243rd 半日备份完成，无核心代码变更，GitHub 完全同步
