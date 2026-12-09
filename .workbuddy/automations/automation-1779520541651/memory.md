@@ -1,5 +1,16 @@
 # 自动备份任务执行历史
 
+## 2026-12-09 12:45 — 第二百四十五次执行
+- **触发**：项目半日备份自动化任务；距上次 2026-12-08 06:21 约 30.4 小时，窗口迟到约 18.4 小时
+- **开工核对**：`git ls-remote origin HEAD` 一次成功，远端 HEAD=`ca9c6bf` = 本地 = 第 244 次终态 @437，无遗留占位
+- **Git 状态**：主仓库受控核心代码零变更；全目录最近 24 小时扫描无新业务文件变动
+- **嵌套仓库**：citation-gen 6729d6b / typing-test a26492a / vocab-test 0f35153 / math-practice 123df1f，本地与远端逐一一致；仅既有 debug.log、grade.yaml、practice.yaml 未跟踪，不入库
+- **安全维护**：发现四个子仓库 remote URL 内嵌 Token，已恢复为不含凭据的 HTTPS 地址；Token 未写入日志或档案
+- **变更文件**：主仓库提交仅备份记录（两份 automation memory 同步 + 其他记忆/档案为 gitignored）；新建 2026-12-09.md、更新 MEMORY.md 与 .private/project-backup.md
+- **主仓库（操作前）**：437 commits 本地 / 437 GitHub（0 差异，HEAD=ca9c6bf）
+- **操作**：写当日日志/长期记忆/完整档案/双路径 automation memory → 备份记录 commit + Token push → 终态回填 commit + push → 远端核验
+- **结果**：待回填
+
 ## 2026-12-08 06:21 — 第二百四十四次执行
 - **触发**：项目半日备份自动化任务（约 12h 周期；距上次 2026-12-07 20:51 约 9.5 小时，正常触发）
 - **开工核对**：`git ls-remote origin` 一次成功，远端 HEAD=`710cf1b` = 本地 = 243rd 终态 @435，无遗留占位
