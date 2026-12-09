@@ -1,5 +1,16 @@
 # 自动备份任务执行历史
 
+## 2026-12-10 00:01 — 第二百四十六次执行
+- **触发**：项目半日备份自动化任务；距上次 2026-12-09 12:45 约 11.3 小时，窗口提前约 0.7 小时触发
+- **开工核对**：`git ls-remote origin HEAD` 一次成功，远端 HEAD=`7265c3d` = 本地 = 第 245 次终态 @439，无遗留占位，无 443 阻断
+- **Git 状态**：主仓库受控核心代码零变更（`git diff --stat` 空输出）；全目录最近 12 小时扫描仅命中档案自身（上轮写入），无新业务文件
+- **嵌套仓库**：11 个子仓库本地 HEAD 与远端逐一一致（citation-gen 6729d6b / math-practice 123df1f / typing-test a26492a / vocab-test 0f35153 / predictor 4f6bcb2 / free-translator fbe4a92 / ai-toolbox 6521f56 / image-toollab d43411d / galaxymind 101e8b3 / resume-builder 6fbc374 / free-translator-extension 6ecfdad）；仅既有 debug.log、grade.yaml、practice.yaml 未跟踪，不入库
+- **安全维护**：发现 predictor / galaxymind / resume-builder 三个子仓库 remote URL 内嵌 Token，已恢复为不含凭据的 HTTPS 地址；Token 未写入日志或档案
+- **变更文件**：主仓库提交仅本记忆文件（其他记忆/档案为 gitignored）；新建 2026-12-10.md、更新 MEMORY.md 与 .private/project-backup.md
+- **主仓库（操作前）**：439 commits 本地 / 439 GitHub（0 差异，HEAD=7265c3d）
+- **操作**：写当日日志 / 长期记忆 / 完整档案 / 双路径 automation memory → 备份记录 commit + Token push → 终态回填 commit + push → 远端核验
+- **结果**：待回填
+
 ## 2026-12-09 12:45 — 第二百四十五次执行
 - **触发**：项目半日备份自动化任务；距上次 2026-12-08 06:21 约 30.4 小时，窗口迟到约 18.4 小时
 - **开工核对**：`git ls-remote origin HEAD` 一次成功，远端 HEAD=`ca9c6bf` = 本地 = 第 244 次终态 @437，无遗留占位
