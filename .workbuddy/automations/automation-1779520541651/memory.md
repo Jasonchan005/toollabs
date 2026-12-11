@@ -4649,5 +4649,5 @@
 - **安全维护**：11 个子仓库 remote URL 全部干净无内嵌 Token
 - **主仓库（操作前）**：441 commits，HEAD=fc4ab0f，与远端一致；git-tracked 46 文件
 - **操作**：新建 2026-12-11.md → MEMORY.md 置顶 247th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
-- **权威终态**：备份记录 @442（实测，一次推送成功无 443 阻断）+ 终态回填 @443（自引用，以 ls-remote 实测为准）；443 本地 / 443 远端 0 差异；remote URL 已恢复无 Token
+- **权威终态**：备份记录 9d09f7f（@442，实测，一次推送成功无 443 阻断）+ 终态回填 @443（自引用，以 ls-remote 实测为准）；443 本地 / 443 远端 0 差异；remote URL 已恢复无 Token
 - **结论**：✅ 247th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常已记录
