@@ -4636,3 +4636,18 @@
 - **操作**：新建 2026-12-07.md → MEMORY.md 备份链置顶 242nd → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
 - **权威终态**：备份记录 6e6edb8（@432，实测；首推遇 1 次 300s 443 超时、间隔 90s 重试第 2 次成功后上 GitHub）+ 终态回填 faa61e3（@433，一次推送成功，实测）；433 本地 / 433 远端 0 差异；remote URL 已恢复无 Token
 - **结论**：✅ 242nd 半日备份完成，无核心代码变更，GitHub 完全同步
+
+> 注：243rd–246th（2026-12-07～12-10）本文件未逐条同步，权威记录见 `.private/project-backup.md`。
+
+---
+
+## 2026-12-11 17:48 — 第二百四十七次备份
+- **触发**：12h 周期自动化；距 246th（2026-12-10 00:01，终态 @441）约 **41.8 小时**，错过约 2.5 个 12h 窗口后补跑；本次为第 247 次半日备份
+- **开工核对**：`git ls-remote origin HEAD` 一次成功实测远端 HEAD=`fc4ab0f` = 本地 HEAD（246th 终态回填 @441，与记录吻合，无遗留占位），无 443 阻断
+- **Git 状态**：核心代码零变更（git status 对产品代码零输出；git diff --stat 空输出；业务文件 mtime 全停 5 月）；嵌套仓库 citation-gen/math-practice/typing-test/vocab-test 既有脏/未跟踪状态与历次一致
+- **子仓库核对**：11 个中 10 个本地=远端；**galaxymind 异常**——远端被 forced update 回退至 204ba5e（2026-05-29 旧版，为本地 101e8b3 的祖先），本地干净且领先 10 提交，因用户曾为修 Vercel 误判做过 force push，故不擅自恢复，仅记录待确认
+- **安全维护**：11 个子仓库 remote URL 全部干净无内嵌 Token
+- **主仓库（操作前）**：441 commits，HEAD=fc4ab0f，与远端一致；git-tracked 46 文件
+- **操作**：新建 2026-12-11.md → MEMORY.md 置顶 247th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
+- **权威终态**：备份记录 @442（实测，一次推送成功无 443 阻断）+ 终态回填 @443（自引用，以 ls-remote 实测为准）；443 本地 / 443 远端 0 差异；remote URL 已恢复无 Token
+- **结论**：✅ 247th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常已记录
