@@ -4661,5 +4661,5 @@
 - **子仓库核对**：11 个中 10 个本地=远端、remote URL 全部干净无 Token；galaxymind 异常延续——远端 204ba5e（旧版），本地 101e8b3 干净领先 10 提交，沿用 247th 决策不擅自恢复，待用户确认
 - **主仓库（操作前）**：443 commits，HEAD=9f36cbe，与远端一致；git-tracked 46 文件
 - **操作**：新建 2026-12-12.md → MEMORY.md 置顶 248th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
-- **权威终态**：备份记录（@444）+ 终态回填 @445（自引用，以 ls-remote 实测为准）；445 本地 / 445 远端 0 差异；remote URL 已恢复无 Token
+- **权威终态**：备份记录 4e6106d（@444，实测，一次推送成功无 443 阻断）+ 终态回填 @445（自引用，以 ls-remote 实测为准）；445 本地 / 445 远端 0 差异；remote URL 已恢复无 Token
 - **结论**：✅ 248th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常延续待确认
