@@ -4673,5 +4673,5 @@
 - **子仓库核对**：remote URL 全部干净无 Token；vocab-test/typing-test/math-practice 既有未跟踪调试产物脏状态延续，其余干净；galaxymind 异常延续——本地 101e8b3 干净领先，远端曾观测回退至 204ba5e，沿用 247th 决策不擅自恢复，待用户确认
 - **主仓库（操作前）**：445 commits，HEAD=19224d2e，与远端 248th 记录一致；git-tracked 46 文件
 - **操作**：新建 2026-12-14.md → MEMORY.md 置顶 249th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
-- **权威终态**：备份记录（@446）+ 终态回填（@447，自引用，以 ls-remote 实测为准）；remote URL 已恢复无 Token
-- **结论**：✅ 249th 半日备份完成，无核心代码变更；galaxymind 远端回退异常延续待确认
+- **权威终态**：备份记录 cc82aa4（@446，一次推送成功无 443 阻断）+ 终态回填 bf15f6e（@447，实测）；447 本地 / 447 远端 0 差异（ls-remote 实测），remote URL 已恢复无 Token
+- **结论**：✅ 249th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常延续待确认
