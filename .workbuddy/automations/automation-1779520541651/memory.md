@@ -4675,3 +4675,15 @@
 - **操作**：新建 2026-12-14.md → MEMORY.md 置顶 249th → project-backup.md 前插 → 双写 automation memory → git add -A + commit + push（标准模板），完成后恢复 remote URL
 - **权威终态**：备份记录 cc82aa4（@446，一次推送成功无 443 阻断）+ 终态回填 bf15f6e（@447，实测）；447 本地 / 447 远端 0 差异（ls-remote 实测），remote URL 已恢复无 Token
 - **结论**：✅ 249th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常延续待确认
+
+---
+
+## 2026-12-17 10:00 — 第二百五十次备份
+- **触发**：12h 周期自动化；距 249th（2026-12-14 12:02，终态 @447）约 **70.0 小时**，错过约 6 个 12h 窗口后补跑；本次为第 250 次半日备份
+- **开工核对**：`git ls-remote origin HEAD` 一次成功实测远端 HEAD=`bf15f6e` = 本地 HEAD（249th 终态回填 @447，与记录吻合，无遗留占位），无 443 阻断
+- **Git 状态**：核心代码零变更（git status 仅 3 个嵌套仓库未跟踪占位 math-practice/typing-test/vocab-test + automation memory 自身；git diff --stat 仅 automation memory 2 行）；核心文件 mtime 全停 5 月（index.html 05-27 / pdf-to-word.html 05-24 / sitemap.xml 05-26 / vercel.json 05-23 / robots.txt 05-25）；顶层近 3 天变动仅 project-backup.md（249th 自身写入）
+- **子仓库核对**：10 个本地 HEAD 与上轮一致、remote URL 全部干净无 Token；galaxymind 异常延续——远端 204ba5e（旧版），本地 101e8b3 干净领先 10 提交，沿用 247th 决策不擅自恢复，待用户确认
+- **主仓库（操作前）**：447 commits，HEAD=bf15f6e，本地/远端 0 差异；git-tracked 46 文件
+- **操作**：新建 2026-12-17.md → MEMORY.md 置顶 250th → project-backup.md 前插 → 双写 automation memory → git add -A + 备份记录 commit + push（标准模板）→ 终态回填 commit + push
+- **权威终态**：备份记录 fd37b1c（@448，实测，一次推送成功无 443 阻断）+ 终态回填 @449（自引用不写 hash，以 ls-remote 实测为准）；remote URL 已恢复无 Token
+- **结论**：✅ 250th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常延续待确认
