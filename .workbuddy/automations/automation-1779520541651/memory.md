@@ -4722,5 +4722,5 @@
 - **⚠️ galaxymind 异常延续**：本地 101e8b3 干净；远端 ls-remote 本轮遇瞬态连接重置未实测，沿用 247th 决策不擅自恢复，待用户确认
 - **主仓库（操作前）**：451 commits，HEAD=`01a0ce4`，git-tracked 46 文件
 - **操作**：新建 2026-12-19.md → MEMORY.md 置顶 253rd 并修正 252nd → project-backup.md 头部修正+前插 → 双写 automation memory → git add -A + 备份记录 commit + push → 终态回填 commit + push
-- **权威终态**：备份记录 @452（自引用不写 hash，以 ls-remote 实测为准）+ 终态回填 @453（自引用不写 hash，以 ls-remote 实测为准）
+- **权威终态**：备份记录 8a03dc1（@452，实测，一次推送成功无 443 阻断）+ 终态回填 @453（自引用不写 hash，以 push 后 ls-remote 实测为准）
 - **结论**：✅ 253rd 半日备份完成，无核心代码变更，GitHub 完全同步；252nd 虚假终态已据实修正；galaxymind 远端回退异常延续待确认
