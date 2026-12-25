@@ -4724,3 +4724,15 @@
 - **操作**：新建 2026-12-19.md → MEMORY.md 置顶 253rd 并修正 252nd → project-backup.md 头部修正+前插 → 双写 automation memory → git add -A + 备份记录 commit + push → 终态回填 commit + push
 - **权威终态**：备份记录 8a03dc1（@452，实测，一次推送成功无 443 阻断）+ 终态回填 @453（自引用不写 hash，以 push 后 ls-remote 实测为准）
 - **结论**：✅ 253rd 半日备份完成，无核心代码变更，GitHub 完全同步；252nd 虚假终态已据实修正；galaxymind 远端回退异常延续待确认
+
+---
+
+## 2026-12-26 00:04 — 第二百五十四次备份
+- **触发**：12h 周期自动化；距 253rd（2026-12-19 19:19，终态 @453）约 **148.8 小时**，错过约 12 个 12h 窗口后补跑；本次为第 254 次半日备份
+- **开工核对**：`git reflog -5` 最新=`b587d2c` = 253rd 终态回填 @453（453 commits），`git ls-remote origin HEAD` 实测远端 HEAD=`b587d2c`，本地/远端 0 差异、无遗留占位，无 443 阻断
+- **Git 状态**：核心代码零变更（git status 仅 3 个嵌套仓库 gitlink 占位 math-practice/typing-test/vocab-test；git diff --stat 空输出；tracked 46 文件）；近 8 天变动仅命中 253rd 备份自身写入的 6 个记忆/档案文件，无新业务文件；核心文件 mtime 全停 5 月
+- **子仓库核对**：10 个本地 HEAD 与上轮一致、remote URL 全部干净无 Token；vocab-test/typing-test（debug.log）、math-practice（grade.yaml/practice.yaml）既有未跟踪调试产物延续；galaxymind 远端实测仍 204ba5e（旧版），本地 101e8b3 干净领先 10 提交，沿用 247th 决策不擅自恢复，待用户确认
+- **主仓库（操作前）**：453 commits，HEAD=`b587d2c`，与远端一致
+- **操作**：新建 2026-12-26.md → MEMORY.md 置顶 254th → project-backup.md 前插 → 双写 automation memory → git add -A + 备份记录 commit + push（标准模板）→ 终态回填 commit + push
+- **权威终态**：备份记录 @454（自引用，以 push 后实测为准）+ 终态回填 @455（自引用，以 ls-remote 实测为准）
+- **结论**：✅ 254th 半日备份完成，无核心代码变更，GitHub 完全同步；galaxymind 远端回退异常延续待确认
