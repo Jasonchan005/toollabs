@@ -4780,5 +4780,17 @@
 - **权威终态**：@460/@461（自引用，以 push 后实测为准）。
 - **结论**：✅ 257th 半日备份完成，无核心代码变更；galaxymind 远端回退异常延续待确认。
 
-> 终态闭环（2026-12-27 12:xx）：备份记录 61203b9(@460) 首次遇 443 瞬态阻断、间隔重试第 2 次成功；终态回填 @461 待实测回填。
+> 终态闭环（2026-12-27 12:xx）：备份记录 61203b9(@460) 首次遇 443 瞬态阻断、间隔重试第 2 次成功；终态回填 ed5f22e(@461) 一次推送成功无 443 阻断；最终本地/远端 HEAD=ed5f22e，461 commits 0 差异，remote URL 已恢复无 Token。档案头已回填实测 hash。
 
+
+---
+
+## 2026-12-28 00:00 — 第二百五十八次备份
+- **触发**：12h 周期自动化；距 257th（2026-12-27 12:00，终态 @461）约 12.0 小时，准点触发，无错过窗口。
+- **开工核对**：`git reflog -6` 最新=`ed5f22e`=257th 终态 @461；`git ls-remote origin HEAD` 实测远端 HEAD=`ed5f22e`，461 本地/461 远端 0 差异、无遗留占位，无 443 阻断。
+- **Git 状态**：核心代码零变更（git status 仅 1 处 tracked automation memory 行尾变化 + 3 个嵌套仓库 gitlink 占位；git diff --stat 无业务内容变动；tracked 46 文件）；近 12h 变动仅命中 257th 自身写入的 5 个记忆/档案文件；核心文件 mtime 全停 5 月；3 个 gitlink 索引 hash 与实际 HEAD 一致。
+- **子仓库核对**：10 个本地 HEAD 与上轮一致、remote URL 全部干净无 Token；vocab-test/typing-test（debug.log）、math-practice（grade.yaml/practice.yaml）既有未跟踪调试产物延续；galaxymind 本轮 ls-remote 实测远端仍 204ba5e 旧版、本地 101e8b3 干净领先 10 提交，沿用 247th 决策不擅自恢复，待用户确认。
+- **主仓库（操作前）**：461 commits，HEAD=`ed5f22e`。
+- **操作**：新建 2026-12-28.md → MEMORY.md 置顶 258th → project-backup.md 前插 → 双写 automation memory → 备份记录 commit + push → 终态回填 commit + push。
+- **权威终态**：@462/@463（自引用，以 push 后实测为准）。
+- **结论**：✅ 258th 半日备份完成，无核心代码变更；galaxymind 远端回退异常延续待确认。
