@@ -4882,7 +4882,7 @@
 - **子仓库核对**：10 个本地 HEAD 与上轮一致、remote URL 全部干净无 Token；vocab-test/typing-test（debug.log）、math-practice（grade.yaml/practice.yaml）既有未跟踪调试产物延续；galaxymind 本轮 ls-remote 遇 443 瞬态阻断（Connection was reset）未实测，沿用 258th 实测（远端 204ba5e、本地 101e8b3 领先 10 提交）与 247th 决策不擅自恢复，待用户确认。
 - **主仓库（操作前）**：473 commits，HEAD=`d5589d4`。
 - **操作**：新建 2026-12-31.md → MEMORY.md 置顶 264th → project-backup.md 前插 → 双写 automation memory → 备份记录 commit + push → 终态回填 commit + push。
-- **权威终态**：备份记录 @474 + 终态回填 @475（自引用，以 push 后实测为准）。
+- **权威终态**：备份记录 7e86be9（@474，实测，一次推送成功）+ 终态回填 @475（自引用，以 push 后实测为准）。
 - **结论**：✅ 264th 半日备份完成，无核心代码变更；galaxymind 远端回退异常延续待确认。
 
 
